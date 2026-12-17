@@ -56,7 +56,7 @@ namespace Velorental
             result = new Label
             {
                 Name = "Result",
-                Text = "Укажите параметры и нажмите «Рассчитать».",
+                Text = "С третьего обращения действует скидка 5%.",
                 Dock = DockStyle.Fill,
                 TextAlign = ContentAlignment.MiddleLeft
             };
