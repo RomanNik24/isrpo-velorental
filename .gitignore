@@ -1,0 +1,15 @@
+# Rider and Visual Studio local settings
+/.vs/
+/.idea/
+*.user
+*.suo
+*.rsuser
+
+# Build outputs, test data and temporary files
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.log
+*.tmp
+*.bak
+*.pdb
