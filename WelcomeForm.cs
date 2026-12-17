@@ -19,7 +19,7 @@ namespace Velorental
                 Dock = DockStyle.Fill,
                 Padding = new Padding(24),
                 ColumnCount = 1,
-                RowCount = 4
+                RowCount = 3
             };
             layout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
             layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
@@ -42,7 +42,17 @@ namespace Velorental
             var actions = new FlowLayoutPanel { AutoSize = true, Dock = DockStyle.Fill };
             var close = new Button { Text = "Выход", AutoSize = true };
             close.Click += (sender, args) => Close();
+            var openRental = new Button { Name = "OpenRental", Text = "Рассчитать аренду", AutoSize = true };
+            openRental.Click += (sender, args) =>
+            {
+                using (var rental = new RentalForm())
+                {
+                    rental.ShowDialog(this);
+                }
+            };
+            actions.Controls.Add(openRental);
             actions.Controls.Add(close);
+            AcceptButton = openRental;
             layout.Controls.Add(actions, 0, 2);
             Controls.Add(layout);
             CancelButton = close;
